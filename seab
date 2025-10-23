@@ -1,0 +1,30 @@
+warning: in the working copy of 'iced-beverages/frozen-mocha-blended.md', LF will be replaced by CRLF the next time Git touches it
+[1mdiff --git a/hot-beverages/caffe-latte.md b/hot-beverages/caffe-latte.md[m
+[1mindex be4f6a4..a71914e 100644[m
+[1m--- a/hot-beverages/caffe-latte.md[m
+[1m+++ b/hot-beverages/caffe-latte.md[m
+[36m@@ -5,7 +5,7 @@[m
+ ## Ingredients[m
+ [m
+ - 1 oz espresso roast[m
+[31m-- 1 cup whole milk[m
+[32m+[m[32m- 1 cup almond milk[m
+ - Milk frother[m
+ - Optional sweetener[m
+ [m
+[1mdiff --git a/iced-beverages/frozen-mocha-blended.md b/iced-beverages/frozen-mocha-blended.md[m
+[1mindex 77421af..7aa479f 100644[m
+[1m--- a/iced-beverages/frozen-mocha-blended.md[m
+[1m+++ b/iced-beverages/frozen-mocha-blended.md[m
+[36m@@ -24,3 +24,10 @@[m
+ ### Step 3[m
+ [m
+ - Pour blended mixture into 16-oz glass.[m
+[32m+[m
+[32m+[m
+[32m+[m
+[32m+[m
+[32m+[m[32m### Step 4[m
+[32m+[m
+[32m+[m[32m- testing git[m
+\ No newline at end of file[m
